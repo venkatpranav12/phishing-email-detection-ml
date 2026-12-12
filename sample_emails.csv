@@ -1,1 +1,14 @@
 
+email_text,label
+"URGENT: Your bank account is suspended. Verify your account immediately at http://example.com/login",Phishing
+"Congratulations! Claim your free prize now. Click here http://example.com/prize",Phishing
+"Your password has expired. Update payment details immediately at http://example.com/update",Phishing
+"Limited time offer! Login immediately to claim your reward.",Phishing
+"Confirm your identity now to prevent account suspension.",Phishing
+"Click here to verify your account and claim your reward.",Phishing
+"Hello, please find the meeting agenda attached. Looking forward to our discussion.",Safe
+"Your monthly newsletter is ready. Thank you for subscribing.",Safe
+"Thank you for attending our webinar. Here are the presentation notes.",Safe
+"Your order has been shipped. You can check the delivery status on our official website.",Safe
+"Hi team, the project review meeting is scheduled for Monday at 10 AM.",Safe
+"Your appointment confirmation is attached. Thank you for booking with us.",Safe
